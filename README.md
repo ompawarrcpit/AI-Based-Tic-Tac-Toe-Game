@@ -51,7 +51,7 @@ In this application:
 
 ## Installation Instructions
 
-> **Note:** Replace `YOUR_REPOSITORY_URL` below with your actual Git repository URL once published.
+> **Note:** Replace `https://github.com/ompawarrcpit/AI-Based-Tic-Tac-Toe-Game.git ` below with your actual Git repository URL once published.
 
 Open **PowerShell** (or the VS Code Integrated Terminal) and run:
 
@@ -208,7 +208,7 @@ python -m pytest --cov=. --cov-report=term-missing
 
 ## Author
 
-- **Name**: `[Your Name]`
-- **Role**: `[AI/ML Intern / Python Developer]`
-- **Email**: `[your.email@example.com]`
-- **GitHub / LinkedIn**: `[Your Profile URL]`
+- **Name**: `[om patil]`
+- **Role**: `[AI/ML Intern /]`
+- **Email**: `[omdipakpatil02@gmail.com.com]`
+- **GitHub / LinkedIn**: `[https://github.com/L]`
